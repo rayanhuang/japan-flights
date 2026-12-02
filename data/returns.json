@@ -431,5 +431,25 @@
   ],
   "src": "Google 單程",
   "checked": "2026-11-27"
+ },
+ {
+  "route": "TYO-TPE",
+  "date": "2027-06-22",
+  "air": "泰國獅航",
+  "deps": [
+   "17:20"
+  ],
+  "src": "Google 單程",
+  "checked": "2026-12-03"
+ },
+ {
+  "route": "TYO-TPE",
+  "date": "2027-06-22",
+  "air": "捷星日本航空",
+  "deps": [
+   "22:40"
+  ],
+  "src": "Google 單程",
+  "checked": "2026-12-03"
  }
 ]
