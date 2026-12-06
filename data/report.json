@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06 08:00",
+ "updated": "2026-12-07 08:00",
  "subNote": "Google Flights 查 9 筆（第 9 筆札幌被擋）；鹿兒島讀華航低價頁；北海道、仙台、熊本華航沿用",
- "takeaway": "12/6 Google Flights 被擋，僅更新鹿兒島（華航低價頁 13,969，09-30~10-05）；其餘目的地沿用 12/5。 大阪原方案已超出範圍，暫缺。",
+ "takeaway": "12/7 Google Flights 第 1 筆即被擋（BLOCKED），未重試；鹿兒島以華航低價頁更新（07-15~07-20、08-12~08-17、10-07~10-12），其餘 9 個目的地沿用 12/5 或更早的價格，仍以訂票頁為準。",
  "caveat": "⚠️ 12/2 Google Flights 重查東京、大阪、名古屋、福岡、熊本、廣島、沖繩，鹿兒島讀華航低價頁；北海道、仙台沿用 12/1（Google 被擋）。Google 配的是「該航空最便宜的回程」，不一定是 12:00 後那一班；回程班次請訂票時自行選，價格可能略有差異。廉航行李費為估算，都是查詢時價格，以訂票頁為準。",
  "bestIntro": "只列符合「玩 4～6 天、請假 ≤4 天、回程日本 12:00 後起飛、含託運行李」的實際日期票價，依含行李總價由低到高（同價時請假少的優先）。廣島目前沒有符合條件的方案，列一筆參考價；仙台只找到 2 個符合的方案。華航、長榮、星宇、國泰經濟艙一般含託運行李，但最低票種不一定含，請在訂票頁確認。廉航價格已加上來回 20kg 行李費（估算）。標 <span class=\"tag t-warn\">🔥 降價</span> 的是今天觸發降價警報的方案。",
  "dests": [
@@ -19,7 +19,7 @@
      "bag": 1900,
      "bagText": "約 1,900（估，950/段）",
      "approx": true,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。去程 00:10 紅眼。訂票時選回程 20:45 班次，價格可能略有差異",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。去程 00:10 紅眼。訂票時選回程 20:45 班次，價格可能略有差異",
      "gfLow": null
     },
     {
@@ -33,7 +33,7 @@
      "bag": 1880,
      "bagText": "約 1,880（估）",
      "approx": true,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。訂票時選回程 12:30 班次，價格可能略有差異",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。訂票時選回程 12:30 班次，價格可能略有差異",
      "gfLow": null
     },
     {
@@ -47,7 +47,7 @@
      "bag": 2000,
      "bagText": "約 2,000（估）",
      "approx": true,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。訂票時選回程 17:20 班次，價格可能略有差異",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。訂票時選回程 17:20 班次，價格可能略有差異",
      "gfLow": null
     }
    ]
@@ -87,7 +87,7 @@
      "bag": 1900,
      "bagText": "約 1,900（估，950/段）",
      "approx": true,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。Google 標示票價偏低（比平常便宜 2,680），與前次同價；回程 22:45",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。Google 標示票價偏低（比平常便宜 2,680），與前次同價；回程 22:45",
      "gfLow": 2680
     },
     {
@@ -101,7 +101,7 @@
      "bag": 1900,
      "bagText": "約 1,900（估，950/段）",
      "approx": true,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。訂票時選回程 13:45 班次，價格可能略有差異",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。訂票時選回程 13:45 班次，價格可能略有差異",
      "gfLow": null
     },
     {
@@ -115,7 +115,7 @@
      "bag": 0,
      "bagText": "一般已含（請確認）",
      "approx": false,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 12:20",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 12:20",
      "gfLow": null
     }
    ]
@@ -134,7 +134,7 @@
      "bag": 2696,
      "bagText": "約 2,700（估，1,348/段，偏保守）",
      "approx": true,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 16:20",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 16:20",
      "gfLow": null
     },
     {
@@ -148,7 +148,7 @@
      "bag": 0,
      "bagText": "一般已含（請確認）",
      "approx": false,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 19:10",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 19:10",
      "gfLow": null
     },
     {
@@ -162,7 +162,7 @@
      "bag": 0,
      "bagText": "一般已含（請確認）",
      "approx": false,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。長榮回程 12:20、19:20 皆有；選 19:20，訂票時價格可能略有差異",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。長榮回程 12:20、19:20 皆有；選 19:20，訂票時價格可能略有差異",
      "gfLow": null
     }
    ]
@@ -210,7 +210,7 @@
      "bag": 0,
      "bagText": "一般已含（請確認）",
      "approx": false,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。Google 有查到華航直飛 15,158，但廣島回程只有 11:25（不符 12:00），僅列參考價",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。Google 有查到華航直飛 15,158，但廣島回程只有 11:25（不符 12:00），僅列參考價",
      "gfLow": null,
      "ref": true,
      "dateText": null
@@ -223,37 +223,37 @@
     {
      "air": "中華航空",
      "kind": "fsc",
-     "out": "2027-09-30",
-     "ret": "2027-10-05",
-     "flights": "回 12:25 鹿兒島→桃園（CI119）；去程班次見華航低價頁",
-     "retDep": "12:25",
-     "fare": 13969,
-     "bag": 0,
-     "note": "華航低價頁 2026-12-06 查到 13,969（09-30~10-05，回程 10-05 週二 12:25 CI119，需在訂票頁確認含行李）",
-     "gfLow": null
-    },
-    {
-     "air": "中華航空",
-     "kind": "fsc",
      "out": "2027-07-15",
      "ret": "2027-07-20",
      "flights": "回 12:25 鹿兒島→桃園（CI119）；去程班次見華航低價頁",
      "retDep": "12:25",
      "fare": 13972,
      "bag": 0,
-     "note": "華航低價頁 2026-12-06 查到 13,972（07-15~07-20，回程 07-20 週二 12:25 CI119，需在訂票頁確認含行李）",
+     "note": "華航低價頁 2026-12-07 查到 13,972（07-15~07-20）（回程週二 12:25 CI119，需在訂票頁確認含行李）",
      "gfLow": null
     },
     {
      "air": "中華航空",
      "kind": "fsc",
-     "out": "2027-06-24",
-     "ret": "2027-06-29",
+     "out": "2027-08-12",
+     "ret": "2027-08-17",
      "flights": "回 12:25 鹿兒島→桃園（CI119）；去程班次見華航低價頁",
      "retDep": "12:25",
-     "fare": 13973,
+     "fare": 13972,
      "bag": 0,
-     "note": "<b>沿用 12/4</b>：華航低價頁 2026-12-04 查到 13,973（06-24~06-29，回程 12:25 CI119，需在訂票頁確認含行李）；12-05 低價頁未再列此組",
+     "note": "華航低價頁 2026-12-07 查到 13,972（08-12~08-17）（回程週二 12:25 CI119，需在訂票頁確認含行李）",
+     "gfLow": null
+    },
+    {
+     "air": "中華航空",
+     "kind": "fsc",
+     "out": "2027-10-07",
+     "ret": "2027-10-12",
+     "flights": "回 12:25 鹿兒島→桃園（CI119）；去程班次見華航低價頁",
+     "retDep": "12:25",
+     "fare": 16131,
+     "bag": 0,
+     "note": "華航低價頁 2026-12-07 查到 16,131（10-07~10-12）（回程週二 12:25 CI119，需在訂票頁確認含行李）",
      "gfLow": null
     }
    ]
@@ -272,8 +272,10 @@
      "bag": 1900,
      "bagText": "約 1,900（估，950/段）",
      "approx": true,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。Google 標示票價偏低（比平常便宜 628）。回程 21:30",
-     "gfLow": 628
+     "note": "<b>沿用 12/5 參考價</b>：出發日 03-06 已超出搜尋範圍（3/7 起），12/7 Google Flights 被擋無法重查，僅列參考；回程 21:30",
+     "gfLow": 628,
+     "ref": true,
+     "dateText": null
     },
     {
      "air": "樂桃",
@@ -286,8 +288,10 @@
      "bag": 1900,
      "bagText": "約 1,900（估）",
      "approx": true,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 13:35",
-     "gfLow": null
+     "note": "<b>沿用 12/5 參考價</b>：出發日 03-06 已超出搜尋範圍（3/7 起），12/7 Google Flights 被擋無法重查，僅列參考；回程 13:35",
+     "gfLow": null,
+     "ref": true,
+     "dateText": null
     },
     {
      "air": "泰國獅航",
@@ -300,8 +304,10 @@
      "bag": 2000,
      "bagText": "約 2,000（估）",
      "approx": true,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 19:30",
-     "gfLow": null
+     "note": "<b>沿用 12/5 參考價</b>：出發日 03-06 已超出搜尋範圍（3/7 起），12/7 Google Flights 被擋無法重查，僅列參考；回程 19:30",
+     "gfLow": null,
+     "ref": true,
+     "dateText": null
     }
    ]
   },
@@ -319,7 +325,7 @@
      "bag": 1900,
      "bagText": "約 1,900（估，950/段）",
      "approx": true,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。訂票時選回程 12:05 班次，價格可能略有差異",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。訂票時選回程 12:05 班次，價格可能略有差異",
      "gfLow": null
     },
     {
@@ -333,7 +339,7 @@
      "bag": 0,
      "bagText": "一般已含（請確認）",
      "approx": false,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 16:25",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 16:25",
      "gfLow": null
     },
     {
@@ -347,7 +353,7 @@
      "bag": 0,
      "bagText": "一般已含（請確認）",
      "approx": false,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 15:05",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 15:05",
      "gfLow": null
     }
    ]
@@ -366,7 +372,7 @@
      "bag": 0,
      "bagText": "一般已含（請確認）",
      "approx": false,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 16:15",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 16:15",
      "gfLow": null
     },
     {
@@ -380,7 +386,7 @@
      "bag": 0,
      "bagText": "一般已含（請確認）",
      "approx": false,
-     "note": "<b>沿用 12/5</b>（12/6 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 17:25",
+     "note": "<b>沿用 12/5</b>（12/6、12/7 Google Flights 被擋）。Google Flights 2026-12-05 重查來回價。回程 17:25",
      "gfLow": null
     }
    ]
@@ -522,7 +528,9 @@
   "<b>熊本</b>目前只有華航 2 筆舊紀錄（沿用），其餘不符。",
   "<b>鹿兒島</b>以華航低價頁為準（12/5 讀取）；2027 夏季班表未公告。",
   "<b>每個目的地只查 1 個日期窗口</b>，其他日期可能更便宜。",
-  "<b>促銷：</b>週六不查，沿用前次促銷（build 判斷是否結束）。"
+  "<b>促銷：</b>週六不查，沿用前次促銷（build 判斷是否結束）。",
+  "12/7 Google Flights 被擋，9 個目的地（鹿兒島除外）未重查，沿用舊價",
+  "大阪、沖繩、廣島：出發日超出範圍或回程不符，僅列參考價（Google Flights 被擋無法重查）"
  ],
  "sources": [
   "Google Flights（2026-11-18 查詢）：<a href=\"https://www.google.com/travel/flights?hl=zh-TW&amp;curr=TWD&amp;gl=TW&amp;q=Flights%20from%20TPE%20to%20TYO%20on%202027-06-17%20through%202027-06-22\">東京 6/17–6/22</a>、<a href=\"https://www.google.com/travel/flights?hl=zh-TW&amp;curr=TWD&amp;gl=TW&amp;q=Flights%20from%20TPE%20to%20KIX%20on%202027-03-03%20through%202027-03-08\">關西 3/3–3/8</a>、<a href=\"https://www.google.com/travel/flights?hl=zh-TW&amp;curr=TWD&amp;gl=TW&amp;q=Flights%20from%20TPE%20to%20NGO%20on%202027-06-17%20through%202027-06-22\">中部 6/17–6/22</a>；其餘目的地見前次（11/16、11/17）查詢",
@@ -615,7 +623,7 @@
   }
  ],
  "notify": {
-  "promo": "週日不查，沿用前次促銷",
-  "method": "Google Flights 第 1 筆即被擋（BLOCKED）未重試；鹿兒島讀華航低價頁；其餘 9 個目的地沿用 12/5 或更早；未另開網頁"
+  "promo": "週一已查，搜尋結果皆為過期活動，沿用前次促銷",
+  "method": "Google Flights 第 1 筆（大阪）即被擋（BLOCKED）未重試，共 0 筆成功；鹿兒島讀華航低價頁；其餘 9 個目的地沿用 12/5 或更早；未另開網頁"
  }
 }
